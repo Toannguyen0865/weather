@@ -220,7 +220,7 @@ export default function CityDetail({ params }: { params: { name: string } }) {
               style={{
                 width: "120px",
                 height: "120px",
-                filter: "drop-shadow(0 0 20px rgba(56, 189, 248, 0.4))",
+                filter: "var(--icon-drop-shadow-lg)",
               }}
             />
             <p
@@ -514,10 +514,11 @@ export default function CityDetail({ params }: { params: { name: string } }) {
                       {time}
                     </span>
                     <img
-                      src={`https://openweathermap.org/img/wn/${item.icon}.png`}
+                      src={`https://openweathermap.org/img/wn/${item.icon}@2x.png`}
                       alt={item.description}
                       width={50}
                       height={50}
+                      style={{ filter: "var(--icon-drop-shadow)" }}
                     />
                     <span
                       style={{

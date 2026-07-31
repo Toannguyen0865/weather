@@ -1,34 +1,40 @@
 :root {
-  --bg-color: #0f172a;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --glass-bg: rgba(255, 255, 255, 0.05);
-  --glass-border: rgba(255, 255, 255, 0.1);
-  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-  --accent-color: #38bdf8;
-  --accent-glow: rgba(56, 189, 248, 0.5);
+  --bg-color: #2e1065;
+  --text-primary: #fff5f5;
+  --text-secondary: #fbcfe8;
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  --accent-color: #f97316;
+  --accent-glow: rgba(249, 115, 22, 0.6);
   --danger: #ef4444;
-  --input-bg: rgba(0, 0, 0, 0.2);
+  --input-bg: rgba(0, 0, 0, 0.25);
+  --icon-drop-shadow: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.5));
+  --icon-drop-shadow-lg: drop-shadow(0 4px 16px rgba(255, 255, 255, 0.4));
+  --button-text: #ffffff;
 }
 
 body.light-mode {
-  --bg-color: #f8fafc;
-  --text-primary: #1e293b;
-  --text-secondary: #64748b;
-  --glass-bg: rgba(255, 255, 255, 0.5);
-  --glass-border: rgba(255, 255, 255, 0.8);
-  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
-  --accent-color: #0ea5e9;
-  --accent-glow: rgba(14, 165, 233, 0.3);
-  --input-bg: rgba(255, 255, 255, 0.5);
+  --bg-color: #fff7ed;
+  --text-primary: #4a044e;
+  --text-secondary: #9d174d;
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 8px 32px 0 rgba(234, 88, 12, 0.15);
+  --accent-color: #ea580c;
+  --accent-glow: rgba(234, 88, 12, 0.4);
+  --input-bg: rgba(255, 255, 255, 0.7);
+  --icon-drop-shadow: drop-shadow(0 2px 8px rgba(74, 4, 78, 0.4));
+  --icon-drop-shadow-lg: drop-shadow(0 4px 16px rgba(74, 4, 78, 0.3));
+  --button-text: #ffffff;
 
-  /* Bright, airy mesh gradient for light mode */
+  /* Sunset airy mesh gradient for light mode */
   background-image: 
-    radial-gradient(at 40% 20%, rgba(224, 242, 254, 1) 0px, transparent 50%),
-    radial-gradient(at 80% 0%, rgba(186, 230, 253, 0.8) 0px, transparent 50%),
-    radial-gradient(at 0% 50%, rgba(240, 249, 255, 1) 0px, transparent 50%),
-    radial-gradient(at 80% 100%, rgba(186, 230, 253, 0.6) 0px, transparent 50%),
-    radial-gradient(at 0% 0%, rgba(240, 249, 255, 1) 0px, transparent 50%);
+    radial-gradient(at 10% 20%, rgba(254, 215, 170, 0.8) 0px, transparent 60%),
+    radial-gradient(at 90% 10%, rgba(251, 207, 232, 0.9) 0px, transparent 60%),
+    radial-gradient(at 20% 90%, rgba(233, 213, 255, 0.8) 0px, transparent 60%),
+    radial-gradient(at 80% 80%, rgba(253, 186, 116, 0.8) 0px, transparent 60%),
+    radial-gradient(at 50% 50%, rgba(255, 247, 237, 1) 0px, transparent 70%);
 }
 
 * {
@@ -42,13 +48,13 @@ body {
   background-color: var(--bg-color);
   color: var(--text-primary);
   min-height: 100vh;
-  /* Premium pure CSS starry night / dark cloud background that loads instantly and never fails */
+  /* Premium sunset mesh gradient background */
   background-image: 
-    radial-gradient(at 40% 20%, rgba(30, 58, 138, 0.4) 0px, transparent 50%),
-    radial-gradient(at 80% 0%, rgba(56, 189, 248, 0.15) 0px, transparent 50%),
-    radial-gradient(at 0% 50%, rgba(15, 23, 42, 1) 0px, transparent 50%),
-    radial-gradient(at 80% 100%, rgba(30, 58, 138, 0.3) 0px, transparent 50%),
-    radial-gradient(at 0% 0%, rgba(15, 23, 42, 1) 0px, transparent 50%);
+    radial-gradient(at 10% 10%, rgba(190, 24, 93, 0.6) 0px, transparent 60%),
+    radial-gradient(at 90% 20%, rgba(234, 88, 12, 0.5) 0px, transparent 60%),
+    radial-gradient(at 20% 90%, rgba(76, 29, 149, 0.8) 0px, transparent 60%),
+    radial-gradient(at 80% 80%, rgba(157, 23, 77, 0.7) 0px, transparent 60%),
+    radial-gradient(at 50% 50%, rgba(46, 16, 101, 1) 0px, transparent 80%);
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -81,7 +87,7 @@ body {
 
 .glass-button {
   background: var(--accent-color);
-  color: #0f172a;
+  color: var(--button-text);
   border: none;
   border-radius: 8px;
   padding: 12px 24px;
