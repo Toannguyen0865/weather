@@ -73,17 +73,32 @@ export default function Dashboard() {
 
   if (loading) {
     return (
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "center",
-          alignItems: "center",
-          height: "100vh",
-          color: "var(--accent-color)",
-        }}
-      >
-        <RefreshCw className="animate-spin" size={48} />
-      </div>
+      <main style={{ padding: "40px 20px", maxWidth: "1200px", margin: "0 auto" }}>
+        <header style={{ textAlign: "center", marginBottom: "40px" }} className="animate-pulse">
+          <div className="skeleton-box" style={{ height: "56px", width: "100%", maxWidth: "400px", margin: "0 auto 16px", borderRadius: "8px" }} />
+          <div className="skeleton-box" style={{ height: "24px", width: "100%", maxWidth: "300px", margin: "0 auto 32px", borderRadius: "8px" }} />
+          <div className="skeleton-box" style={{ height: "56px", width: "100%", maxWidth: "600px", margin: "0 auto", borderRadius: "28px" }} />
+        </header>
+
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "24px" }} className="animate-pulse">
+          <div className="skeleton-box" style={{ height: "32px", width: "200px", borderRadius: "8px" }} />
+          <div className="skeleton-box" style={{ height: "40px", width: "100px", borderRadius: "8px" }} />
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "24px" }}>
+          {[1, 2, 3, 4, 5, 6].map((i) => (
+            <div key={i} className="glass-panel animate-pulse" style={{ height: "280px", padding: "24px", display: "flex", flexDirection: "column" }}>
+              <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "24px" }}>
+                <div className="skeleton-box" style={{ height: "32px", width: "120px" }} />
+                <div className="skeleton-box" style={{ height: "32px", width: "64px", borderRadius: "16px" }} />
+              </div>
+              <div className="skeleton-box" style={{ height: "64px", width: "64px", marginBottom: "16px", alignSelf: "center", borderRadius: "50%" }} />
+              <div className="skeleton-box" style={{ height: "48px", width: "140px", marginBottom: "16px", alignSelf: "center" }} />
+              <div className="skeleton-box" style={{ height: "24px", width: "80%", margin: "auto auto 0", alignSelf: "center" }} />
+            </div>
+          ))}
+        </div>
+      </main>
     );
   }
 
